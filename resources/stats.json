@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-21",
   "totals": {
-    "watched": 576,
-    "rated": 496,
+    "watched": 577,
+    "rated": 497,
     "average": 4.1,
     "five_star": 90,
-    "diary_entries": 405,
+    "diary_entries": 406,
     "rewatches": 85
   },
   "per_year": [
@@ -41,9 +41,9 @@
     },
     {
       "year": 2026,
-      "count": 80,
+      "count": 81,
       "rewatches": 13,
-      "average": 4.16
+      "average": 4.15
     }
   ],
   "ratings": [
@@ -77,7 +77,7 @@
     },
     {
       "rating": 4.0,
-      "count": 147
+      "count": 148
     },
     {
       "rating": 4.5,
@@ -115,7 +115,7 @@
     },
     {
       "decade": 1990,
-      "count": 51
+      "count": 52
     },
     {
       "decade": 2000,
@@ -2967,6 +2967,13 @@
       "d": "2026-12-01",
       "r": 3.0,
       "rw": 0
+    },
+    {
+      "t": "Twister",
+      "y": 1996,
+      "d": "2026-12-15",
+      "r": 4.0,
+      "rw": 0
     }
   ],
   "films": [
@@ -5771,6 +5778,11 @@
       "t": "You Can See Everything",
       "y": 2026,
       "r": 5.0
+    },
+    {
+      "t": "Twister",
+      "y": 1996,
+      "r": 4.0
     }
   ]
 }
